@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+PRD.md
+generate_context.py
+src/ingestion/
